@@ -1,0 +1,6 @@
+{
+  "name": "Photo to PDF",
+  "description": "Convert any image or photo into a high-quality PDF document instantly offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
